@@ -1,0 +1,20 @@
+# MannequinMaster configuration
+limits:
+  max-bots-per-player: 60          # armies + hunters + actors combined
+bots:
+  show-army-names: true            # floating name tags on army members (real players always have one)
+  broadcast-deaths: true           # "X was slain by Y" in chat when a bot dies
+  drop-items: false                # bots drop nothing when killed
+  remove-on-owner-quit: true       # clean up a player's bots when they log out
+follow:
+  teleport-distance: 48            # army teleports to you if farther than this (blocks)
+  mimic-pose: true                 # army crouches/swims/glides with you
+  mimic-swing: true                # army swings arms when you do
+hunters:
+  silence-trim: true               # full netherite + silence trim
+  damage-multiplier: 1.0           # scale ALL bot damage up or down
+  fake-explosions: true            # cart/crystal blasts never break blocks (keep true)
+fx:
+  footsteps: true                  # footstep + landing sounds that match the block underfoot
+  sprint-particles: true           # block dust while running
+  knockback: true                  # bots get knocked back when you hit them

@@ -1,0 +1,23 @@
+# Fake SMP scene. Run with: /mm run example-smp
+join Alex
+wait 1s
+join Steve
+wait 2s
+color Alex gold
+rank Steve red [ADMIN]
+kit Steve netherite
+item Steve main netherite_sword
+wait 2s
+say Alex yo whats going on
+rwait 20 60
+say Steve someone is griefing spawn again
+wait 2s
+advancement Alex goal Monster Hunter
+wait 3s
+repeat 3
+jump Alex
+wait 10
+end
+death Alex slain Steve
+wait 3s
+leave Steve

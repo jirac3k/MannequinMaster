@@ -1,0 +1,13 @@
+name: MannequinMaster
+version: '${version}'
+main: dev.mannequinmaster.MannequinMasterPlugin
+api-version: '26.3'
+description: Armies, pro PvP hunters, recordings and player-like actors built from vanilla mannequins.
+author: MannequinMaster
+permissions:
+  mannequinmaster.use:
+    description: Use /mm
+    default: op
+  mannequinmaster.immune:
+    description: Hunters and armies will never target or damage this player
+    default: false

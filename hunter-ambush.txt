@@ -1,0 +1,15 @@
+# Example scene: a player-like actor gets ambushed by a hunter trio.
+# EDIT THE NAMES FIRST: replace "Steve" with the exact name of the player who should be hunted.
+# Run it with:  /mm run hunter-ambush
+join Alex
+wait 1s
+kit Alex netherite trim
+item Alex main netherite_sword
+color Alex gold
+say Alex finally, a quiet night
+wait 4s
+say Alex ...did you hear that
+rwait 20 50
+hunters Steve mace:pro cart:pro sword:pro
+wait 6s
+say Alex oh no
